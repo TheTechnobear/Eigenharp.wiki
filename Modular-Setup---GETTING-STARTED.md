@@ -1,7 +1,7 @@
 # Overview
 The modular setup scripts and configs are designed to allow anyone to create EigenD setups from scratch, only selecting what they want. This is useful, as it not only allows unique customisations but also results in smaller setups which are quicker to load.
 
-NEW: for the impatient you can watch this video http://youtu.be/0VYmIO7aBb8 where I walk through how to get started, but come back here after as there are more details in the text below
+NEW: for the impatient you can watch this video http://youtu.be/0VYmIO7aBb8 where I walk through how to get started, but come back here after as there are more details in the text below. (inspired by Antonio's fantastic video: http://youtu.be/WizAznWGS4E)
 
 
 # Status
@@ -104,4 +104,3 @@ export DEBUG=
 
 
 Thats it, I hope to have more later, but this should get you started!
-
