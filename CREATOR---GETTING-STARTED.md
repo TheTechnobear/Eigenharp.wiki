@@ -1,5 +1,5 @@
 # Overview
-The modular setup scripts and configs are designed to allow anyone to create EigenD setups from scratch, only selecting what they want. This is useful, as it not only allows unique customisations but also results in smaller setups which are quicker to load.
+The creator scripts and configs are designed to allow anyone to create EigenD setups from scratch, only selecting what they want. This is useful, as it not only allows unique customisations but also results in smaller setups which are quicker to load.
 
 NEW: for the impatient you can watch this video http://youtu.be/0VYmIO7aBb8 where I walk through how to get started, but come back here after as there are more details in the text below. (inspired by Antonio's fantastic video: http://youtu.be/WizAznWGS4E)
 
@@ -7,6 +7,8 @@ NEW: for the impatient you can watch this video http://youtu.be/0VYmIO7aBb8 wher
 # Status
 Its early days!
 There are lots of things still to add, and the way it works will undoubtedly evolve as we get more familiar with requirements and wishes, but evolution is the best way forward... just be aware your configuration may need updating .. of course if you save your created setups, these will be unaffected by changes!
+Please note: this used to be called modular setup, it now has been renamed to CREATOR
+
 
 Likely changes:
 - Lots more modules, which add supports for things like talkers, scalers, metronomes, etc... basically everything in an normal eigenD setups
@@ -26,14 +28,13 @@ git mac client - a proper mac application, just add the repository , and then pr
 * its only running and testing on mac osx, you could probably use on windows if you install something like cygwin, but im not supporting it :)
 
 # Creating your first setup!
-a) download stuff from git  ... it can go anywhere, but lets say you do it to ~/github/Eigenharp
-b) start terminal
-c) in terminal type:
-cd ~/github/Eigenharp/Scripts/modular
+1. download stuff from git  ... it can go anywhere, but lets say you do it to ~/github/Eigenharp
+2. start terminal
+3. in terminal type:  cd ~/github/Eigenharp/creator
+5. start eigend, load a blank setup
+6. in terminal type: bin/createsetup.sh pico conf/basicdemo.conf
 
-d) start eigend, load a blank setup
-e) in terminal type:
-bin/createsetup.sh pico conf/basicaudiounit.conf
+** Note: more sophisticated setups may use EigenBrowser, so it is recommended to have this started as well. **
 
 this will output lots of lines, of belcanto code that is being executed, each one will have an OK beside it.
 which shows its been executed.
