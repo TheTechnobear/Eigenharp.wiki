@@ -62,4 +62,11 @@ IMPORTANT POINT : the belcanto IS IDENTICAL, it just doesnt need the script 'pre
 ## Generated scripts cannot be executed by Commander
 Yes, as above,  as they are bscript scripts, if you want to execute them in Commander you will need the 'script name' preamble. but easier to just use bscript :o) 
 
-
+## Id like to just generate the script, I dont want to run into a setup in EigenD - can I?
+Yes, use the DEBUG option   
+e.g.  
+`export DEBUG=y  
+bin/createsetup.bc pico conf/basicdemo.conf  > x.bc
+export DEBUG=
+`  
+this will create a file called x.bc in current directory. it will not execute the belcanto AND you do not even need EigenD running. (as its not executing anything!)
