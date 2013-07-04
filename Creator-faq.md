@@ -40,3 +40,11 @@ now when createsetup.sh is created it will output the belcanto to stdout (you ca
 to change back to executing use:
 export DEBUG=
 
+## Can the setups be run on all devices?
+Creator provides the facilities to create cross-devices setups (i.e. that work on pico, tau and alpha), 
+BUT to do so, developers of configurations (and to a lesser extent modules) have to make this work, and this is not a minor undertaking. I personally try to strive towards this goal, as I think its will be very useful to the community.
+creator/conf - should be cross platform
+creator/pico|tau|alpha - are device specific
+
+## How can I help?
+At this stage writing new modules is the best way, although creating setups using creator (preferably cross device ones) is also very useful.
