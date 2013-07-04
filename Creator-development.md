@@ -88,14 +88,14 @@ Ok this modules links the rig into the keygroup, you can see it takes 4 paramete
 
 Lets have a quick look at the script  
 
-`# this script will link a rig to a keygroup and the mixer console on a given channel
-# VAR1=%VAR1% keygroup to link VAR2=%VAR2% rig to link VAR3=%VAR3% mixer channel, VAR4=%VAR4% keygroup channel
-scheduler identifier to %VAR2% scheduler identifier connect
-metronome 1 to %VAR2% connect
-%VAR2% to console mixer mixer channel %VAR3% connect
-%VAR1% hey output %VAR3% create
-%VAR1% hey keygroup output %VAR3% key column to 1 set
-%VAR1% hey keygroup output %VAR3% key row to %VAR3%  set
+`# this script will link a rig to a keygroup and the mixer console on a given channel  
+# VAR1=%VAR1% keygroup to link VAR2=%VAR2% rig to link VAR3=%VAR3% mixer channel, VAR4=%VAR4% keygroup channel  
+scheduler identifier to %VAR2% scheduler identifier connect  
+metronome 1 to %VAR2% connect  
+%VAR2% to console mixer mixer channel %VAR3% connect  
+%VAR1% hey output %VAR3% create  
+%VAR1% hey keygroup output %VAR3% key column to 1 set  
+%VAR1% hey keygroup output %VAR3% key row to %VAR3%  set  
 %VAR1% output keygroup %VAR3% to %VAR2% into channel %VAR4% connect`
 
 Ok, the comments are important here.. MOST modules will have a comment on the first lines to say what it does AND what the parameters/variables are used for... so you don't have to read the belcanto to use it, just read the comment. Of course you know belcanto so you can check yourself, but some of the module scripts are pretty long, e.g. rigs so this is helpful  
@@ -127,8 +127,8 @@ e.g. if it fails to create keygroup, of course it will fail when other belcanto 
 I run createsetup and generate the belcanto.
 e.g.  
 `export DEBUG=y  
-bin/createsetup.bc pico conf/basicdemo.conf  > x.bc
-export DEBUG=
+bin/createsetup.bc pico conf/basicdemo.conf  > x.bc  
+export DEBUG=  
 `  
 (last line just takes it out of debug mode)  
 So this will create a file called x.bc with the belcanto code, with all the substitutions done. this is useful for two reasons.
