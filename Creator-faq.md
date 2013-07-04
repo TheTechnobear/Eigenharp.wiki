@@ -52,3 +52,14 @@ At this stage writing new modules is the best way, although creating setups usin
 ## I want to develop my own module what do I need/ need to know?  
 Belcanto .. basically all the modules are simple belcanto if you know belcanto you CAN write a modules, see development guide here for more details.  
 Workbench .. is NOT required, but it lets you see what is going on inside EigenD, so hard to do anything non trivial without it, as your kind of coding blind - but it IS possible!
+
+## Modules seemed to be missing the 'script name' header, used in eigenlabs scripts, and cannot be run from commander - why?
+Correct!!!  
+The 'script name' is simply a way to for eigenD to be able to run scripts via the interpreter (using the load belcanto command)  
+BUT we are not doing this, we are sending the commands directly to the interpreter (ie. we dont ask the interpreter to load the file!). We do this using the eigenlabs supplied 'bscript' utility.  
+IMPORTANT POINT : the belcanto IS IDENTICAL, it just doesnt need the script 'preamble'
+
+## Generated scripts cannot be executed by Commander
+Yes, as above,  as they are bscript scripts, if you want to execute them in Commander you will need the 'script name' preamble. but easier to just use bscript :o) 
+
+
