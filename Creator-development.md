@@ -90,15 +90,13 @@ Lets have a quick look at the script
 
 `# this script will link a rig to a keygroup and the mixer console on a given channel
 # VAR1=%VAR1% keygroup to link VAR2=%VAR2% rig to link VAR3=%VAR3% mixer channel, VAR4=%VAR4% keygroup channel
-
 scheduler identifier to %VAR2% scheduler identifier connect
 metronome 1 to %VAR2% connect
 %VAR2% to console mixer mixer channel %VAR3% connect
 %VAR1% hey output %VAR3% create
 %VAR1% hey keygroup output %VAR3% key column to 1 set
 %VAR1% hey keygroup output %VAR3% key row to %VAR3%  set
-%VAR1% output keygroup %VAR3% to %VAR2% into channel %VAR4% connect
-`  
+%VAR1% output keygroup %VAR3% to %VAR2% into channel %VAR4% connect`
 
 Ok, the comments are important here.. MOST modules will have a comment on the first lines to say what it does AND what the parameters/variables are used for... so you don't have to read the belcanto to use it, just read the comment. Of course you know belcanto so you can check yourself, but some of the module scripts are pretty long, e.g. rigs so this is helpful  
 The rest really forms the same as before, Creator simply goes through each line and substitutes variables with the values passed in from the config file.  
