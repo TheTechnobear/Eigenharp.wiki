@@ -1,39 +1,39 @@
 A few questions about Creator
 
-# What is modular setup vs Creator?
+## What is modular setup vs Creator?
 Creator started life as modular setup but I renamed it, to be more descriptive, so it replaces it!
 
-# What is Creator?
+## What is Creator?
 Creator allows users to create setups for EigenD from scratch with no knowledge of belcanto.
 The idea is that the it would be nice to not overload your setup with features you dont need, just have a setup that has just what you want.
 It can also be used to extend existing setups.
 
-# Do I need to know Belcanto?
+## Do I need to know Belcanto?
 - To create setups using existing configuration files, or will small modifications -NO
 - To create setups using existing modules, based on existing config files - probably NO, depending upon how complex your setups are, and if you understand the modules
 - to create new modules - YES
 
-# Do I need workbench?
+## Do I need workbench?
 No, its all belcanto code.
 BUT, if you are developing new modules, then workbench is very useful, as it allows you to see what has been created.
 
-# What are all the files?
+## What are all the files?
 There are 3 basic files, in creator
 creator/bin - the 'executables' to run creator
 creator/conf/*.conf - configuration files, which tell creator how to combine modules to form a setup
 creator/*.bc - module files
 
-# What is a module?
+## What is a module?
 All the files called something.bc are modules, they really are just belcanto scripts which can be combined together.
 They are called modules to express the idea, that each one does ONE thing e.g. creates a rig. or links in a recorder. These modules are then combined (within a config file) to form a 'setup'
 
-# Is Creator only useful for creating setups? or can I use it to extend setups?
+## Is Creator only useful for creating setups? or can I use it to extend setups?
 Both. 
 Creator does not care if you are starting from a blank setup, or an existing setup.
 The module files are also not dependent on a blank setup either, though some may not be applicable e.g. create device.bc 
 Of course, your configuration file will be dependent on the starting point
 
-# Can I see the belcanto generated?
+## Can I see the belcanto generated?
 Yes, in terminal type:
 export DEBUG=y
 now when createsetup.sh is created it will output the belcanto to stdout (you can of course redirect to a file!) and it will not run
