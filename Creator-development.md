@@ -37,11 +37,12 @@ general point in conf files, and modules (.bc) , # as first character on line, i
 
 ## basic demo explained
 
-'createdevice.bc:
-basicsetup.bc:
-keymaps/factory_main.bc:main keygroup:
-rigs/createsynth.bc:synth rig 1:
-linkrig.bc:main keygroup:synth rig 1:1:1:'
+`createdevice.bc:`  
+`basicsetup.bc:`  
+`keymaps/factory_main.bc:main keygroup:`  
+`rigs/createsynth.bc:synth rig 1:`  
+`linkrig.bc:main keygroup:synth rig 1:1:1:`  
+
 
 First, we can see there are 5 lines, each executes a module.
 ### `createdevice.bc:`  
@@ -64,14 +65,14 @@ Ok this is interesting for two reasons...
 - THIRD, keymaps, ok this is just a convention, these directories hold the keyboard mappings. and are help in the device directories.. because they are the most likely thing to be different between devices, since they have different size keyboards!  
 now lets look at the script...  well the first 2 lines, as the rest follows the same
 
-`%VAR1% hey mode key column to 3 set
-%VAR1% hey mode key row to 4 set
-`  
+`%VAR1% hey mode key column to 3 set`  
+`%VAR1% hey mode key row to 4 set`  
+  
 the important bit is `%VAR1%` , this says to use the first parameter (or variable, hence VAR), if you remember from above this was set to 'main keygroup'  
 so when executed we end up with  
-`main keygroup hey mode key column to 3 set
-main keygroup hey mode key row to 4 set
-`  
+`main keygroup hey mode key column to 3 set`  
+`main keygroup hey mode key row to 4 set`  
+
 Yes, its really as simple as that!!!  
 
 ### `rigs/createsynth.bc:synth rig 1:`  
@@ -126,10 +127,10 @@ e.g. if it fails to create keygroup, of course it will fail when other belcanto 
 ### Seeing script
 I run createsetup and generate the belcanto.
 e.g.  
-`export DEBUG=y  
-bin/createsetup.bc pico conf/basicdemo.conf  > x.bc  
-export DEBUG=  
-`  
+`export DEBUG=y`  
+`bin/createsetup.bc pico conf/basicdemo.conf  > x.bc`  
+`export DEBUG=`  
+  
 (last line just takes it out of debug mode)  
 So this will create a file called x.bc with the belcanto code, with all the substitutions done. this is useful for two reasons.
 - You can see the final belcanto, and you can run manually into commander, look at to check syntax etc.
