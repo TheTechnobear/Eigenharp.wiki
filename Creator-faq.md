@@ -19,9 +19,9 @@ BUT, if you are developing new modules, then workbench is very useful, as it all
 
 ## What are all the files?
 There are 3 basic files, in creator
-creator/bin/* - the 'executables' to run creator
-creator/conf/*.conf - configuration files, which tell creator how to combine modules to form a setup
-creator/modules/*.bc - module files
+- creator/bin/* - the 'executables' to run creator
+- creator/conf/*.conf - configuration files, which tell creator how to combine modules to form a setup
+- creator/modules/*.bc - module files
 
 ## What is a module?
 All the files called something.bc are modules, they really are just belcanto scripts which can be combined together.
@@ -35,10 +35,10 @@ Of course, your configuration file will be dependent on the starting point
 
 ## Can I see the belcanto generated?
 Yes, in terminal type:
-export DEBUG=y
+`export DEBUG=y`
 now when createsetup.sh is created it will output the belcanto to stdout (you can of course redirect to a file!) and it will not run
 to change back to executing use:
-export DEBUG=
+`export DEBUG=`
 
 ## Can the setups be run on all devices?
 Creator provides the facilities to create cross-devices setups (i.e. that work on pico, tau and alpha), 
