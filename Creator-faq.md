@@ -37,7 +37,7 @@ Of course, your configuration file will be dependent on the starting point
 Yes, in terminal type:  
 `export DEBUG=y`  
 now when createsetup.sh is created it will output the belcanto to stdout (you can of course redirect to a file!) and it will not run  
-to change back to executing use:
+to change back to executing use:  
 `export DEBUG=`
 
 ## Can the setups be run on all devices?
@@ -48,3 +48,7 @@ creator/pico|tau|alpha - are device specific
 
 ## How can I help?
 At this stage writing new modules is the best way, although creating setups using creator (preferably cross device ones) is also very useful.  
+
+## I want to develop my own module what do I need/ need to know?  
+Belcanto .. basically all the modules are simple belcanto if you know belcanto you CAN write a modules, see development guide here for more details.  
+Workbench .. is NOT required, but it lets you see what is going on inside EigenD, so hard to do anything non trivial without it, as your kind of coding blind - but it IS possible!
