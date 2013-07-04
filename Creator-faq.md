@@ -35,7 +35,7 @@ Of course, your configuration file will be dependent on the starting point
 
 ## Can I see the belcanto generated?
 Yes, in terminal type:  
-`export DEBUG=y`
+`export DEBUG=y`  
 now when createsetup.sh is created it will output the belcanto to stdout (you can of course redirect to a file!) and it will not run  
 to change back to executing use:
 `export DEBUG=`
