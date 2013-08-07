@@ -5,3 +5,5 @@ This wiki will contain further documentation about elements contained in the rep
 [Creator - Getting Started](wiki/CREATOR-GETTING-STARTED)  
 [Creator - FAQ](wiki/CREATOR-FAQ)  
 [Creator - Development guide](wiki/CREATOR-DEVELOPMENT)
+[Creator - Create Layout](wiki/CREATOR-CREATE-LAYOUT)
+[Creator - New command line](wiki/CREATOR-COMMANDLINE)
