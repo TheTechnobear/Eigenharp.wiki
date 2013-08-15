@@ -8,6 +8,6 @@ This wiki will contain further documentation about elements contained in the rep
 
 [Creator - Development guide](wiki/CREATOR-DEVELOPMENT)
 
-[Creator - Create Layout](wiki/CREATOR-CREATE-LAYOUT)
+[Creator - Create Layout](wiki/CREATOR-KEYGROUP-LAYOUT)
 
 [Creator - New command line](wiki/CREATOR-COMMANDLINE)
