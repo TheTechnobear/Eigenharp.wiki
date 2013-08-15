@@ -3,10 +3,9 @@ The creator scripts and configs are designed to allow anyone to create EigenD se
 
 NEW: for the impatient you can watch this video http://youtu.be/0VYmIO7aBb8 where I walk through how to get started, but come back here after as there are more details in the text below. (inspired by Antonio's fantastic video: http://youtu.be/WizAznWGS4E)
 
-**Please note:
+Please note:
 - this used to be called modular setup, it now has been renamed to CREATOR
 - some of the documentation still refers to 1.0, as do the above videos
-**
 
 
 
