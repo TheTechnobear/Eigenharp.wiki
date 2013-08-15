@@ -147,7 +147,8 @@ What I can do is:
 - as the rig was created, I delete the rig in Workbench
 - now I have a look at the createsynth.bc to see what the error was ... using techniques above!
 - I fix the error in createsynth.bc 
-- I run createsetup.sh, with x.conf !!!!
+- I run creator.sh, with x.conf !!!!
+- Also you can now use the -C option of creator to run an individual line of a config file
 In this way, I can quickly debug and fix the createsynth.bc without having to run the entire setup again.  
 Of course you can also combined this with the first 2 techniques, to see the belcanto and test it.  
 Then finally once you have createsynth.bc working, delete your temporary x.conf file and run createsetup.sh
