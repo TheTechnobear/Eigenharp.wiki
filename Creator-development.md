@@ -127,11 +127,9 @@ e.g. if it fails to create keygroup, of course it will fail when other belcanto 
 ### Seeing script
 I run createsetup and generate the belcanto.
 e.g.  
-`export DEBUG=y`  
-`bin/createsetup.bc pico conf/basicdemo.conf  > x.bc`  
-`export DEBUG=`  
+
+    bin/creator.sh -D x.bc pico conf/basicdemo.conf 
   
-(last line just takes it out of debug mode)  
 So this will create a file called x.bc with the belcanto code, with all the substitutions done. this is useful for two reasons.
 - You can see the final belcanto, and you can run manually into commander, look at to check syntax etc.
 - It shows you ALL the belcanto, remember in normal mode, templates will not execute lines, after a syntax error, but in this mode all subsequent lines are still generated (because we are not executing the code!)
