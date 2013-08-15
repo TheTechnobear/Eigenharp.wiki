@@ -66,3 +66,12 @@ e.g
     creator.sh -F x.bc pico conf/basicdemo.conf
 
 this will create a file called x.bc in current directory. it will not execute the belcanto AND you do not even need EigenD running. (as its not executing anything!)
+
+
+## Videos mention createsetup.sh
+Yes, this has been replaced by creator.sh in 2.0 as creator is more than just about creating setups. also there are now more command line options. but the basics are the same as before
+
+## Will it run on Windows
+Since 2.0 is java based, yes it will do. However, there is only a start script provided for mac osx.
+But if you look at that you will see all it does is invoke Java, so you can create easy enough.
+But I dont support as I dont have a windows machine.
