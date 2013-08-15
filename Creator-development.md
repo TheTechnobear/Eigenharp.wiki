@@ -1,4 +1,4 @@
-This page is a quick guide on how to start looking at existing setups, and also developing your own modules.
+This page is a quick guide on how to start looking at existing setups, and also developing your own templates.
 
 # Prerequisites - what i assume you know!
 1. you have read the GETTING STARTED guide, through to the bottom!!
@@ -15,25 +15,25 @@ We will work thru the basic demo, to understand what is going on, I will take th
 but its the same for all devices
 
 ## Config files - conf/*
-These files are used to tell Creator how to create a setup, basically what modules to use.  
-Each line says which module to use, and the parameters to use... more on this later
+These files are used to tell Creator how to create a setup, basically what templates to use.  
+Each line says which template to use, and the parameters to use... more on this later
 
-## Modules - modules/*.bc
+## Templates - templates/*.bc
 These are the building block.
-IF you know belcanto then you can EASILY create a new module, they really are just belcanto scripts.
+IF you know belcanto then you can EASILY create a new template, they really are just belcanto scripts.
 There are only 2 differences  
 - They use variables rather than specific names e.g `%VAR1%` 
 e.g.
 normal belcanto script
 `metronome hey start`
-modules script
+templates script
 `%VAR1% hey start`
 ... we will see why in the example later...
 - no header, e.g. Script name ... this is because this is only used when loaded via interpreter, we execute the code directly via bscript (another eigend utility)
 
 # Unravelling the basicdemo
 Ok, first I assume you have run it, and are familiar with what it does... and perhaps take a look in workbench at the results... i.e. so you know what its has created!  
-general point in conf files, and modules (.bc) , # as first character on line, indicates a comment, so you can kind of ignore.
+general point in conf files, and template (.bc) , # as first character on line, indicates a comment, so you can kind of ignore.
 
 ## basic demo explained
 
@@ -44,24 +44,24 @@ general point in conf files, and modules (.bc) , # as first character on line, i
 `linkrig.bc:main keygroup:synth rig 1:1:1:`  
 
 
-First, we can see there are 5 lines, each executes a module.
+First, we can see there are 5 lines, each executes a template.
 ### `createdevice.bc:`  
-ok, so the modules is called createdevice.bc, and has no parameters  (contrast with second line which takes 1, and the last line which takes 4)  
-So lets look at the module... but where is it? Usually they are in creator/modules ... but this one is not!?  
-That is because it is a device specific, so you will find it in creator/modules/device  
-i.e. in this example when running for pico it will use creator/modules/pico/createdevice.bc  
+ok, so the template is called createdevice.bc, and has no parameters  (contrast with second line which takes 1, and the last line which takes 4)  
+So lets look at the template... but where is it? Usually they are in creator/templates ... but this one is not!?  
+That is because it is a device specific, so you will find it in creator/templates/device  
+i.e. in this example when running for pico it will use creator/templates/pico/createdevice.bc  
 
-**RULE: for every module line, creator will looking in the modules AND in modules/device, it will run from either and BOTH  (the device one is always run AFTER the generic one)  **  
+**RULE: for every template line, creator will looking in the templates AND in templates/device, it will run from either and BOTH  (the device one is always run AFTER the generic one)  **  
 
 if you look at createdevice.bc, you will see its just plain belcanto
 
 ### `basicsetup.bc`
-Ok, same as createdevice.bc, no parameters, this time however its in modules as its common to all devices, which is the usual case.
+Ok, same as createdevice.bc, no parameters, this time however its in templates as its common to all devices, which is the usual case.
 
 ### `keymaps/factory_main.bc:main keygroup:`
 Ok this is interesting for two reasons...  
 - FIRST, it has one parameter, `main keygroup`
-- SECOND, the name keymaps/factory_main.bc ... YES, the modules can have sub directories in the name. AND this follows the same search rule ... this will be looked for in modules/keymaps/factory_main.bc AND modules/pico/keymaps/factory_main.bc. in this case its found in the later
+- SECOND, the name keymaps/factory_main.bc ... YES, the templates can have sub directories in the name. AND this follows the same search rule ... this will be looked for in templates/keymaps/factory_main.bc AND templates/pico/keymaps/factory_main.bc. in this case its found in the later
 - THIRD, keymaps, ok this is just a convention, these directories hold the keyboard mappings. and are help in the device directories.. because they are the most likely thing to be different between devices, since they have different size keyboards!  
 now lets look at the script...  well the first 2 lines, as the rest follows the same
 
@@ -77,11 +77,11 @@ Yes, its really as simple as that!!!
 
 ### `rigs/createsynth.bc:synth rig 1:`  
 Ok, as far as creator is concerned this is very similar to last line  
-again, remember search rule, first it looks in modules, then device.. but as this is common, it finds it in modules/rigs/createsynth.bc. then passes the parameter `synth rig 1` as VAR1, which is the name the belcanto use to name the script ... easy!  
+again, remember search rule, first it looks in templates, then device.. but as this is common, it finds it in templates/rigs/createsynth.bc. then passes the parameter `synth rig 1` as VAR1, which is the name the belcanto use to name the script ... easy!  
 
 ### `linkrig.bc:main keygroup:synth rig 1:1:1:`
 we are onto the last line already !!!  
-Ok this modules links the rig into the keygroup, you can see it takes 4 parameters  
+Ok this templates links the rig into the keygroup, you can see it takes 4 parameters  
 - main keygroup - VAR1 , then keygroup to link the rig to 
 - synth rig - VAR 2, the rig to link to the key group
 - 1 - VAR3, the keygroup output to use, and also used as the mixer channels input
@@ -99,7 +99,7 @@ Lets have a quick look at the script
 `%VAR1% hey keygroup output %VAR3% key row to %VAR3%  set`  
 `%VAR1% output keygroup %VAR3% to %VAR2% into channel %VAR4% connect`
 
-Ok, the comments are important here.. MOST modules will have a comment on the first lines to say what it does AND what the parameters/variables are used for... so you don't have to read the belcanto to use it, just read the comment. Of course you know belcanto so you can check yourself, but some of the module scripts are pretty long, e.g. rigs so this is helpful  
+Ok, the comments are important here.. MOST templates will have a comment on the first lines to say what it does AND what the parameters/variables are used for... so you don't have to read the belcanto to use it, just read the comment. Of course you know belcanto so you can check yourself, but some of the template scripts are pretty long, e.g. rigs so this is helpful  
 The rest really forms the same as before, Creator simply goes through each line and substitutes variables with the values passed in from the config file.  
 
 and that is IT, really its is no harder than that!!!
@@ -107,13 +107,13 @@ and that is IT, really its is no harder than that!!!
 
 ## Development process
 Ok, now I will quickly explain how I develop things, there are lots of ways but this is easiest.
-- I create any new modules I need to, because I need some new functionality
+- I create any new templates I need to, because I need some new functionality
 - I create a new configuration file, which has the bare minimum to test this new functionality
-- I run createsetup.sh with the configuration file
+- I run creator.sh with the configuration file
 - It fails to execute, with belcanto, because I have a syntax error :)
 - I correct the error, and run again, it creates setup.. but does not work, 
 - I fix error, run again... and its works perfectly ;o) 
-- I put this module into a larger config that does something useful!
+- I put this template into a larger config that does something useful!
 
 Of course the glib bits here is 'I fix the error' ... how?
 Well there a few things to do...  
@@ -122,7 +122,7 @@ Well there a few things to do...
 as the setup runs, it will say OK against each good line, and a belcanto error for ones with errors.  
 IMPORTANT - look at the first one, as if you get one error early on, it can lead to many later ones.  
 e.g. if it fails to create keygroup, of course it will fail when other belcanto commands try to use it!!  
-**IMPORTANT NOTE - as soon as ONE line fails in a module, it will stop executing other lines in that .bc file, HOWEVER, it will continue to execute the next module/.bc file! ** 
+**IMPORTANT NOTE - as soon as ONE line fails in a templates, it will stop executing other lines in that .bc file, HOWEVER, it will continue to execute the next template/.bc file! ** 
 
 ### Seeing script
 I run createsetup and generate the belcanto.
@@ -134,16 +134,16 @@ e.g.
 (last line just takes it out of debug mode)  
 So this will create a file called x.bc with the belcanto code, with all the substitutions done. this is useful for two reasons.
 - You can see the final belcanto, and you can run manually into commander, look at to check syntax etc.
-- It shows you ALL the belcanto, remember in normal mode, modules will not execute lines, after a syntax error, but in this mode all subsequent lines are still generated (because we are not executing the code!)
+- It shows you ALL the belcanto, remember in normal mode, templates will not execute lines, after a syntax error, but in this mode all subsequent lines are still generated (because we are not executing the code!)
 
 ### Workbench
 I usually have this running, this allows me to see what is being created and linked up.
-Also, it allows me to re-run bits of modules.  
+Also, it allows me to re-run bits of templates.  
 Example:  
-Lets say that in the basicdemo example, rig creation is failing... because of a bug in the module, lets say the scaler creation failed.
+Lets say that in the basicdemo example, rig creation is failing... because of a bug in the template, lets say the scaler creation failed.
 What I can do is:
 - Run the setup as normal, and see the error in the console (as per first step here!)
-- Use workbench, to see where the modules got to.. from here, I can see not far, as scaler is created pretty early, and its not present within the rig.
+- Use workbench, to see where the templates got to.. from here, I can see not far, as scaler is created pretty early, and its not present within the rig.
 - Copy the basicdemo.conf file, to say x.conf ( im going to edit this!)
 - Edit x.conf, and comment all the lines except the rigs/createsynth.bc
 - as the rig was created, I delete the rig in Workbench
@@ -163,4 +163,3 @@ Final tip, if you use VI id recommend using my vi tools, which allow quick execu
 I hope this helps, if something is unclear please either correct this doc, or let me know so I can clarify it.  
 
 Thanks and I hope you enjoy!!!!
-
