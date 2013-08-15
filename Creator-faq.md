@@ -12,7 +12,7 @@ It is now onto version 2.0, and is implemented in Java and uses XML/RPC to talk 
 ## Do I need to know Belcanto?
 - To create setups using existing configuration files, or will small modifications -NO
 - To create setups using existing templates, based on existing config files - probably NO, depending upon how complex your setups are, and if you understand the templates
-- to create new modules - YES
+- to create new template - YES
 
 ## Do I need workbench?
 No, its all belcanto code.  
@@ -21,7 +21,7 @@ BUT, if you are developing new templates, then workbench is very useful, as it a
 ## What are all the files?
 There are 3 basic files, in creator
 - creator/bin/* - the 'executables' to run creator
-- creator/conf/*.conf - configuration files, which tell creator how to combine modules to form a setup
+- creator/conf/*.conf - configuration files, which tell creator how to combine templates to form a setup
 - creator/templates/*.bc - template files
 
 ## What is a template?
