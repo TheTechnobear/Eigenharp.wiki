@@ -25,9 +25,11 @@ features supported:
 As this is now integrated into creator you can use in config files, or can call directly etc.
 
 basic command line:
+
     bin/creator.sh -C "keygroup:kgstartrow:kgendrow:kgrow:kgcol:blockrow:blockcol:courseoffset:increment:revrow:revcol:linear:physical" 
 
 example for original layout
+
     bin/creator.sh -C "KeygroupLayout:keygroup 1:1:23:22:5:1:0:4.0:1:false:true:true:false"
 
 the parameters in order are:
