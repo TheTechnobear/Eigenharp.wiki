@@ -13,7 +13,7 @@ to execute create layout, you will need to download my Eigenharp repo, I suggest
 https://github.com/TheTechnobear/Eigenharp/tree/master/creator 
 
 features supported:
-- vertical, horizontal, block layouts
+- vertical, horizontal, diagonal, block layouts
 - ascending and descending  layouts  aka reversed rows
 - reversed columns
 - custom increments e.g. increment in 3rd
@@ -26,11 +26,11 @@ As this is now integrated into creator you can use in config files, or can call 
 
 basic command line:
 
-    bin/creator.sh -C "keygroup:kgstartrow:kgendrow:kgrow:kgcol:blockrow:blockcol:courseoffset:increment:revrow:revcol:linear:physical" 
+    bin/creator.sh -C "keygroup:kgstartrow:kgendrow:kgrow:kgcol:blockrow:blockcol:courseoffset:increment:revrow:revcol:diagonal:linear:physical" 
 
 example for original layout
 
-    bin/creator.sh -C "KeygroupLayout:keygroup 1:1:23:22:5:1:0:4.0:1:false:true:true:false"
+    bin/creator.sh -C "KeygroupLayout:keygroup 1:1:23:22:5:1:0:4.0:1:false:true:false:true:false"
 
 the parameters in order are:
 keygroup - keygroup apply changes to, should be in quotes e.g. "keygroup 1"
@@ -57,6 +57,8 @@ increment = note increment, the number of
 revrow - rows are reversed, i.e. high notes at top, low notes at bottom (reversed from original)
 
 revcol - columns are reversed, i.e. notes (or courses) from col 5 to 1 (reversed from original)
+
+diagonal - determines whether columns go horizontal (false) or diagonal (true)
 
 linear - true assumes in the incoming keygroup all keys are linear i.e. in one course e.g. alpha 1,1 - 1,120, pico 1,1-1,18 ... false assumes keys are already in courses. i.e. column 1 = 1,1-22 column 2=2,1-2,22
 note: if linear is VERY important that kgendrow is correct, as this is how createlayout 'knows' the key for column 2 is 1+kgend e.g. for a pico 2,1 incoming is 1,10 
