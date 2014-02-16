@@ -11,3 +11,5 @@ This wiki will contain further documentation about elements contained in the rep
 [Creator - Keygroup Layout](wiki/CREATOR-KEYGROUP-LAYOUT)
 
 [Creator - New command line](wiki/CREATOR-COMMANDLINE)
+
+[Pico Mix - Overview](wiki/PICO-OVERVIEW)
