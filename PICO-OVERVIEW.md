@@ -25,11 +25,11 @@ so unlike factory setup, you don't have to hold it down its a toggle, so you can
 the other key on top, is the mode, which tells you which menu you are in, so you don't move from this when toggling. to change mode, just press the mode key to cycle through.
 
 # Modes
-Playing/Menu, as stated above toggled on one key
-Green - is considered 'the performance mode', allows you to select parts (described later), and to select normal, split of fingerer mode, and also what the lowest 2 keys (main keyboard) do e.g. up/down octave or next/prev part.
-Orange - script selection this allows you to load scripts with one key press
-Red - the original pico menus, with the menu key now on the bottom
-Blank - Arranger
+* Playing/Menu, as stated above toggled on one key
+* Green - is considered 'the performance mode', allows you to select parts (described later), and to select normal, split of fingerer mode, and also what the lowest 2 keys (main keyboard) do e.g. up/down octave or next/prev part.
+* Orange - script selection this allows you to load scripts with one key press
+* Red - the original pico menus, with the menu key now on the bottom
+* Blank - Arranger
 
 # Songs and Parts
 I originally envisaged pico mix as a performance setup, where I wanted everything available so I didn't have to load setups (which is slow).
@@ -53,52 +53,52 @@ Limitations: 8 parts
 (all keys are number top to bottom, column/row… column 3 are the round buttons)
 
 ## Playing Mode
-3/1 - changes mode ... green/orange/red/blank
-3/2 - toggles menu/playing
-3/3 , 3/4 instrument selection
+* 3/1 - changes mode ... green/orange/red/blank
+* 3/2 - toggles menu/playing
+* 3/3 , 3/4 instrument selection
 
 ## all menu modes
-3/4 toggle metronome
+* 3/4 toggle metronome
 
 ## green mode = play mode,
-1/1-9 = parts
-2/1 no split
-2/2 split
-2/3 fingerer (au2,cello,clarinet,midi)
+* 1/1-9 = parts
+* 2/1 no split
+* 2/2 split
+* 2/3 fingerer (au2,cello,clarinet,midi)
  
-2/4 bow mode, 1/9,2/9 bow velocity, bow position
-2/5 - 1/9 2/9 up/down part
-2/6 - - 1/9 2/9 up/down octave no split
-2/7 - 1/9 2/9 up/down octave split 1
-2/8 - 1/9 2/9 up/down octave split 2 
+* 2/4 bow mode, 1/9,2/9 bow velocity, bow position
+* 2/5 - 1/9 2/9 up/down part
+* 2/6 - - 1/9 2/9 up/down octave no split
+* 2/7 - 1/9 2/9 up/down octave split 1
+* 2/8 - 1/9 2/9 up/down octave split 2 
 
 ## amber/orange mode = session mode, 
-1/1-8 setup script 
-1/9 script browse
-2/1 select user scripts
-2/2 select pico mix scripts
+* 1/1-8 setup script 
+* 1/9 script browse
+* 2/1 select user scripts
+* 2/2 select pico mix scripts
 
 ## red mode = legacy instrument mode … 
 menu on 3/3
 
 ## blank mode = arranger
-3/3 - menu select
+* 3/3 - menu select
 
-1/1 - course 1 - control mode...
-1/1 - arranger on/off
-2/1 - event mode on/off
-1/2 - start/end loop mode
-2/2 - clear all (double tap)
-1/7 - reset position
-1/8, 2/8 left right
-1/9, 2/9 down, up
+* 1/1 - course 1 - control mode...
+* 1/1 - arranger on/off
+* 2/1 - event mode on/off
+* 1/2 - start/end loop mode
+* 2/2 - clear all (double tap)
+* 1/7 - reset position
+* 1/8, 2/8 left right
+* 1/9, 2/9 down, up
 
-1/2 - course 2 - event
-1/3 - course 3 - event
-1/4 - course 4 - event 
-1/5 - course 5 - event
-1/6 - course 6 - event
-1/7 - course 7 - event
-1/8 - course 8 - event
+* 1/2 - course 2 - event
+* 1/3 - course 3 - event
+* 1/4 - course 4 - event 
+* 1/5 - course 5 - event
+* 1/6 - course 6 - event
+* 1/7 - course 7 - event
+* 1/8 - course 8 - event
 
-1/9,2/9 - down up in all courses﻿
+* 1/9,2/9 - down up in all courses﻿
