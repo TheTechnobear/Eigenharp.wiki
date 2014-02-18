@@ -61,7 +61,7 @@ Limitations: 8 parts
 * 3/4 toggle metronome
 
 ## green mode = play mode,
-* 1/1-9 = parts
+* 1/1-9 = trigger parts
 * 2/1 no split
 * 2/2 split
 * 2/3 fingerer (au2,cello,clarinet,midi)
@@ -72,11 +72,17 @@ Limitations: 8 parts
 * 2/7 - 1/9 2/9 up/down octave split 1
 * 2/8 - 1/9 2/9 up/down octave split 2 
 
+This mode primarily allows you trigger one of the parts from the setup you've selected. The setup is selected in the orange (session) mode.
+
 ## amber/orange mode = session mode, 
-* 1/1-8 setup script 
-* 1/9 script browse
+* 1/1-8 Choose setup script 
+* 1/9 script browse (jumps the EigenBrowser to script selection)
 * 2/1 select user scripts
 * 2/2 select pico mix scripts
+
+Session mode is used to select a setup. Choose whether you want to select a user script or a pico mix script, then select which of those scripts you want. User scripts are initially empty, ready for you to fill in yourself.
+
+If you want to trigger one of the parts then you'll need to be in green (play) mode.
 
 ## red mode = legacy instrument mode … 
 menu on 3/3
