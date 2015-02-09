@@ -37,15 +37,14 @@ general point in conf files, and template (.bc) , # as first character on line, 
 
 ## basic demo explained
 
-`createdevice.bc:`  
-`basicsetup.bc:`  
-`keymaps/factory_main.bc:main keygroup:`  
-`rigs/createsynth.bc:synth rig 1:`  
-`linkrig.bc:main keygroup:synth rig 1:1:1:`  
-
+    createdevice.bc:
+    basicsetup.bc:
+    keymaps/factory_main.bc:main keygroup:
+    rigs/createsynth.bc:synth rig 1:
+    linkrig.bc:main keygroup:synth rig 1:1:1:
 
 First, we can see there are 5 lines, each executes a template.
-### `createdevice.bc:`  
+### createdevice.bc:  
 ok, so the template is called createdevice.bc, and has no parameters  (contrast with second line which takes 1, and the last line which takes 4)  
 So lets look at the template... but where is it? Usually they are in creator/templates ... but this one is not!?  
 That is because it is a device specific, so you will find it in creator/templates/device  
@@ -55,7 +54,7 @@ i.e. in this example when running for pico it will use creator/templates/pico/cr
 
 if you look at createdevice.bc, you will see its just plain belcanto
 
-### `basicsetup.bc`
+### basicsetup.bc
 Ok, same as createdevice.bc, no parameters, this time however its in templates as its common to all devices, which is the usual case.
 
 ### `keymaps/factory_main.bc:main keygroup:`
@@ -65,13 +64,14 @@ Ok this is interesting for two reasons...
 - THIRD, keymaps, ok this is just a convention, these directories hold the keyboard mappings. and are help in the device directories.. because they are the most likely thing to be different between devices, since they have different size keyboards!  
 now lets look at the script...  well the first 2 lines, as the rest follows the same
 
-`%VAR1% hey mode key column to 3 set`  
-`%VAR1% hey mode key row to 4 set`  
+    %VAR1% hey mode key column to 3 set 
+    %VAR1% hey mode key row to 4 set
   
 the important bit is `%VAR1%` , this says to use the first parameter (or variable, hence VAR), if you remember from above this was set to 'main keygroup'  
 so when executed we end up with  
-`main keygroup hey mode key column to 3 set`  
-`main keygroup hey mode key row to 4 set`  
+
+    main keygroup hey mode key column to 3 set 
+    main keygroup hey mode key row to 4 set
 
 Yes, its really as simple as that!!!  
 
@@ -89,15 +89,15 @@ Ok this templates links the rig into the keygroup, you can see it takes 4 parame
 
 Lets have a quick look at the script  
 
-`# this script will link a rig to a keygroup and the mixer console on a given channel`  
-`# VAR1=%VAR1% keygroup to link VAR2=%VAR2% rig to link VAR3=%VAR3% mixer channel, VAR4=%VAR4% keygroup channel`  
-`scheduler identifier to %VAR2% scheduler identifier connect`  
-`metronome 1 to %VAR2% connect`  
-`%VAR2% to console mixer mixer channel %VAR3% connect`  
-`%VAR1% hey output %VAR3% create`  
-`%VAR1% hey keygroup output %VAR3% key column to 1 set`  
-`%VAR1% hey keygroup output %VAR3% key row to %VAR3%  set`  
-`%VAR1% output keygroup %VAR3% to %VAR2% into channel %VAR4% connect`
+    # this script will link a rig to a keygroup and the mixer console on a given channel  
+    # VAR1=%VAR1% keygroup to link VAR2=%VAR2% rig to link VAR3=%VAR3% mixer channel, VAR4=%VAR4% keygroup channel  
+    scheduler identifier to %VAR2% scheduler identifier connect  
+    metronome 1 to %VAR2% connect  
+    %VAR2% to console mixer mixer channel %VAR3% connect  
+    %VAR1% hey output %VAR3% create
+    %VAR1% hey keygroup output %VAR3% key column to 1 set
+    %VAR1% hey keygroup output %VAR3% key row to %VAR3%  set
+    %VAR1% output keygroup %VAR3% to %VAR2% into channel %VAR4% connect
 
 Ok, the comments are important here.. MOST templates will have a comment on the first lines to say what it does AND what the parameters/variables are used for... so you don't have to read the belcanto to use it, just read the comment. Of course you know belcanto so you can check yourself, but some of the template scripts are pretty long, e.g. rigs so this is helpful  
 The rest really forms the same as before, Creator simply goes through each line and substitutes variables with the values passed in from the config file.  
@@ -115,6 +115,7 @@ lets say we have a config lines like:
     midi/linkmidirig.bc:percussion keygroup:midi rig 3:3:11:1:3:
 
 we can now replace this with:
+
     Iterate:%X%:midi rig 1,midi rig 2,midi rig 3:midi/linkmidirig.bc:percussion keygroup:%X%:%IDX%:11:1:%IDX:
 
 ok, this looks confusing, but its pretty straightfoward
